@@ -1,0 +1,6 @@
+{
+  "name": "Pijush Das Portfolio",
+  "description": "An elegant, minimalist portfolio built for Pijush Das, inspired by the design philosophy of Steve Jobs and Apple: simple, powerful, and focused on pure functionality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
